@@ -1,6 +1,6 @@
 # AIFFEL Campus Online Code Peer Review Templete
-- 코더 : 
-- 리뷰어 : 
+- 코더 : 최준호
+- 리뷰어 :최준호 
 
 
 # PRT(Peer Review Template)
@@ -8,7 +8,8 @@
     - 문제에서 요구하는 최종 결과물이 첨부되었는지 확인
         - 중요! 해당 조건을 만족하는 부분을 캡쳐해 근거로 첨부
 
-        ![이미지 첨부](sample_image.png)
+        ![이미지 첨부](sample_image.png)<img width="481" height="315" alt="스크린샷(4)" src="https://github.com/user-attachments/assets/9724e5af-3063-4c2a-b927-14daf86a0584" />
+
     
 - [ ]  **2. 전체 코드에서 가장 핵심적이거나 가장 복잡하고 이해하기 어려운 부분에 작성된 
 주석 또는 doc string을 보고 해당 코드가 잘 이해되었나요?**
